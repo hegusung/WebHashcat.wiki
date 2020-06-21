@@ -7,7 +7,7 @@
 
 **HashcatNode - Install**
 * [Docker](hashcatnode_install_docker)
-* [Manually](hashcatnode_install_manual)
+* [Manual install](hashcatnode_install_manual)
 
 **Usage**
 * TODO
